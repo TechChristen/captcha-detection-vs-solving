@@ -38,13 +38,13 @@ They are workflows that appear to succeed while producing incorrect outcomes.
 
 Common symptoms include:
 
-forms that submit but do not persist,
+- forms that submit but do not persist,
 
-actions that appear successful but are ignored server-side,
+- actions that appear successful but are ignored server-side,
 
-sessions that continue but lose privileges,
+- sessions that continue but lose privileges,
 
-accounts that remain active but are gradually limited.
+- accounts that remain active but are gradually limited.
 
 From the automation’s perspective, everything is fine.
 From the platform’s perspective, verification never occurred.
@@ -57,11 +57,11 @@ In mature systems, CAPTCHA marks a control boundary.
 
 Crossing that boundary without explicit handling is equivalent to:
 
-skipping authentication,
+- skipping authentication,
 
-ignoring rate limits,
+- ignoring rate limits,
 
-bypassing feature flags.
+- bypassing feature flags.
 
 Good automation systems make state explicit.
 
@@ -93,13 +93,13 @@ Detection answers the critical one: what is happening.
 
 Detection enables:
 
-bounded retries,
+- bounded retries,
 
-predictable costs,
+- predictable costs,
 
-enforceable policies,
+- enforceable policies,
 
-observable system behavior.
+- observable system behavior.
 
 Without detection, automation cannot reason about its own execution context.
 
@@ -116,11 +116,11 @@ It should not decide when solving is appropriate.
 
 In well-designed systems:
 
-detection identifies the state,
+- detection identifies the state,
 
-policy determines the response,
+- policy determines the response,
 
-solving is invoked intentionally.
+- solving is invoked intentionally.
 
 This separation is what allows systems to scale without becoming fragile.
 
